@@ -1,0 +1,55 @@
+﻿@model MvcApp.Models.AboutMe
+
+@{
+    ViewData["Title"] = "О себе";
+}
+
+<div class="container">
+    <h1 class="display-4">О себе</h1>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h4>Личная информация</h4>
+                </div>
+                <div class="card-body">
+                    <table class="table table-bordered">
+                        <tr>
+                            <td><strong>ФИО:</strong></td>
+                            <td>@Model.FullName</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Возраст:</strong></td>
+                            <td>@Model.Age лет</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Город:</strong></td>
+                            <td>@Model.City</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Профессия:</strong></td>
+                            <td>@Model.Profession</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Email:</strong></td>
+                            <td><a href="mailto:@Model.Email">@Model.Email</a></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h4>Обо мне</h4>
+                </div>
+                <div class="card-body">
+                    <p>@Model.AboutText</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
